@@ -33,6 +33,9 @@
   "knowsAbout": ["Плавание", "Техника плавания кролем", "Обучение плаванию"]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://i.imgur.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -233,6 +236,41 @@ footer a:hover {color:#fff}
   *,*::before,*::after {scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
 
+
+/* Tablet and mobile finishing pass */
+.aboutgrid {gap:clamp(28px,5vw,64px)}
+.photo {aspect-ratio:4/5;max-height:620px}
+.photo img {min-height:100%;object-position:center}
+.personalgrid {grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.personalcard {position:relative;overflow:hidden}
+.personalcard:before {content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--blue),var(--cyan));opacity:.85}
+.personalcard h3 {letter-spacing:-.5px}
+.personalprice {letter-spacing:-1px;line-height:1.2}
+.personalcard ul {padding-top:8px}
+.gallerygrid {grid-template-columns:repeat(3,minmax(0,1fr))}
+.galleryphoto {aspect-ratio:5/4}
+.galleryphoto img {will-change:transform}
+.cta {padding-top:92px;padding-bottom:92px}
+.cta h2 {max-width:760px;margin:0 auto}
+@media(min-width:601px) and (max-width:1000px) {
+  .personalgrid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .personalcard:last-child {grid-column:1/-1;max-width:calc(50% - 9px);width:100%;justify-self:center}
+  .gallerygrid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .galleryphoto:last-child {grid-column:1/-1;max-width:calc(50% - 8px);width:100%;justify-self:center}
+}
+@media(max-width:600px) {
+  .personalgrid {grid-template-columns:1fr;gap:14px}
+  .personalcard {padding:24px 22px}
+  .gallerygrid {
+    display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;
+    margin-right:-14px;padding:2px 14px 14px 0;
+    scroll-snap-type:x mandatory;scrollbar-width:thin;
+  }
+  .galleryphoto {flex:0 0 min(82vw,340px);aspect-ratio:4/3;scroll-snap-align:start}
+  .galleryphoto:last-child {margin-right:14px}
+  .cta {padding-top:66px;padding-bottom:66px}
+}
+
 </style>
 </head>
 <body>
@@ -288,7 +326,7 @@ footer a:hover {color:#fff}
 <section id="about">
  <div class="container aboutgrid">
   <div class="photo">
-   <img src="https://i.imgur.com/pLMZ5GF.jpg" alt="Алексей Лаврик — тренер по плаванию">
+   <img src="https://i.imgur.com/pLMZ5GF.jpg" alt="Алексей Лаврик — тренер по плаванию" loading="lazy" decoding="async">
   </div>
   <div class="aboutcopy">
    <div class="kicker">О тренере</div>
@@ -387,9 +425,9 @@ footer a:hover {color:#fff}
    <p>Тренировки, соревнования и плавание в действии.</p>
   </div>
   <div class="gallerygrid">
-   <div class="galleryphoto"><img src="https://i.imgur.com/s720CQL.jpg" alt="Тренировка по плаванию"></div>
-   <div class="galleryphoto"><img src="https://i.imgur.com/SdkadxU.jpg" alt="Соревнования по плаванию"></div>
-   <div class="galleryphoto"><img src="https://i.imgur.com/ZH2guVj.jpg" alt="Заплыв"></div>
+   <div class="galleryphoto"><img src="https://i.imgur.com/s720CQL.jpg" alt="Тренировка по плаванию" loading="lazy" decoding="async"></div>
+   <div class="galleryphoto"><img src="https://i.imgur.com/SdkadxU.jpg" alt="Соревнования по плаванию" loading="lazy" decoding="async"></div>
+   <div class="galleryphoto"><img src="https://i.imgur.com/ZH2guVj.jpg" alt="Заплыв" loading="lazy" decoding="async"></div>
   </div>
  </div>
 </section>
