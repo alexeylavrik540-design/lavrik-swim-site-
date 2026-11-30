@@ -53,6 +53,8 @@ nav {min-height:76px;display:flex;align-items:center;justify-content:space-betwe
 .logo span {color:var(--blue)}
 .links {display:flex;gap:24px;font-size:14px;font-weight:700}
 .links a:hover {color:var(--blue)}
+.menu-toggle {display:none;background:transparent;border:1px solid #cfe7f2;border-radius:12px;width:44px;height:44px;padding:10px;cursor:pointer}
+.menu-toggle span {display:block;height:2px;background:var(--navy);margin:5px 0;border-radius:2px}
 .program-tab {display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;color:var(--blue);font-size:13px;font-weight:800;padding:10px 14px;border:1px solid #cfe7f2;border-radius:40px}
 .program-tab:hover {background:var(--ice)}
 .btn {display:inline-flex;justify-content:center;align-items:center;background:var(--blue);color:white;padding:14px 22px;border-radius:50px;font-size:14px;font-weight:800;border:1px solid var(--blue);cursor:pointer}
@@ -133,7 +135,13 @@ footer {background:#041321;color:#b8c9d5;padding:32px 0;font-size:13px}
 .footerrow {display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
 @media(max-width:1000px) {.cards {grid-template-columns:repeat(2,1fr)}}
 @media(max-width:850px) {
- .links {display:none}
+ nav {position:relative;flex-wrap:wrap}
+ .menu-toggle {display:block;order:3}
+ nav>.nav-cta {margin-left:auto}
+ .links {display:none;position:absolute;top:calc(100% + 1px);left:-20px;right:-20px;background:#fff;padding:18px 20px 22px;box-shadow:0 16px 24px #071a2c18;border-bottom:1px solid #e1ebf0;flex-direction:column;gap:0;z-index:20}
+ .links.is-open {display:flex}
+ .links a {padding:12px 4px;border-bottom:1px solid #edf2f5}
+ .links a:last-child {border-bottom:0}
  .aboutgrid {grid-template-columns:1fr;gap:30px}
  .photo {max-width:520px;margin:auto}
  .cards,.stepgrid {grid-template-columns:1fr}
@@ -162,15 +170,18 @@ footer {background:#041321;color:#b8c9d5;padding:32px 0;font-size:13px}
  <div class="container">
   <nav>
    <a class="logo" href="#">LAVRIK <span>SWIM</span></a>
-   <div class="links">
+   <div class="links" id="site-menu">
     <a href="#about">Обо мне</a>
     <a href="#programs">Программы</a>
-     <a href="#personal">Персональная работа</a>
+    <a href="#personal">Персональная работа</a>
     <a href="#how">Как это работает</a>
     <a href="#contact">Контакты</a>
     <a href="https://t.me/lavrikSwim" target="_blank" rel="noopener">Telegram-канал</a>
    </div>
-   <a class="btn" href="https://t.me/Aaallleeexxx96" target="_blank" rel="noopener">Написать мне</a>
+   <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Открыть меню">
+    <span></span><span></span><span></span>
+   </button>
+   <a class="btn nav-cta" href="https://t.me/Aaallleeexxx96" target="_blank" rel="noopener">Написать мне</a>
   </nav>
  </div>
 </header>
@@ -329,5 +340,27 @@ footer {background:#041321;color:#b8c9d5;padding:32px 0;font-size:13px}
  </div>
 </footer>
 
+
+<script>
+(() => {
+  const toggle = document.querySelector(".menu-toggle");
+  const menu = document.getElementById("site-menu");
+  if (!toggle || !menu) return;
+  const closeMenu = () => {
+    menu.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Открыть меню");
+  };
+  toggle.addEventListener("click", () => {
+    const isOpen = toggle.getAttribute("aria-expanded") === "true";
+    menu.classList.toggle("is-open", !isOpen);
+    toggle.setAttribute("aria-expanded", String(!isOpen));
+    toggle.setAttribute("aria-label", isOpen ? "Открыть меню" : "Закрыть меню");
+  });
+  menu.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
+  document.addEventListener("keydown", event => { if (event.key === "Escape") closeMenu(); });
+  window.addEventListener("resize", () => { if (window.innerWidth > 850) closeMenu(); });
+})();
+</script>
 </body>
 </html>
