@@ -85,6 +85,15 @@
       .btn { width:100%; }
       h1 { letter-spacing:-1px; }
     }
+  
+    .review-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .review-card { padding:22px; background:#f7fafc; border:1px solid var(--border); border-radius:15px; }
+    .review-stars { color:#e6a323; letter-spacing:3px; margin-bottom:10px; }
+    .review-card blockquote { margin:0 0 12px; color:#405b72; font-size:14px; }
+    .review-source { color:var(--muted); font-size:12px; font-weight:700; }
+    .review-disclaimer { margin-top:16px; color:var(--muted); font-size:12px; }
+    @media(max-width:700px) { .review-grid { grid-template-columns:1fr; } }
+
   </style>
   <script type="application/ld+json">
   {
@@ -172,7 +181,36 @@
         </div>
       </section>
 
-      <section class="section price-section" id="buy">
+      
+      <section class="section" id="reviews">
+        <h2>Отзывы о работе с тренером</h2>
+        <p class="muted">Ученики и родители отмечают индивидуальный подход, понятные объяснения и внимание к прогрессу.</p>
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+            <blockquote>«Алексей профессионал своего дела. К каждому у него свой подход и особая программа тренировок. Ему легко удалось привить мне любовь к плаванию. Вижу прогресс и буду дальше совершенствовать навыки».</blockquote>
+            <div class="review-source">Отзыв клиента · Яндекс Карты</div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+            <blockquote>«Алексей — отличный тренер, хорошо объясняет технику, даёт интересные задания, да и в целом тренировки проходят очень бодро!»</blockquote>
+            <div class="review-source">Отзыв клиента · Яндекс Карты</div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+            <blockquote>«Алексей смог найти подход к ребёнку, первые результаты тренировок уже видны».</blockquote>
+            <div class="review-source">Отзыв родителя · Яндекс Карты</div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+            <blockquote>«Хочется отметить вовлечённость Алексея в процесс: он всегда рядом с ребёнком, следит, отмечает успехи и ошибки, помогает разбирать и объясняет».</blockquote>
+            <div class="review-source">Отзыв родителя · Яндекс Карты</div>
+          </article>
+        </div>
+        <p class="review-disclaimer">Это отзывы о персональных занятиях с тренером, а не об этой PDF-программе.</p>
+      </section>
+
+<section class="section price-section" id="buy">
         <h2>Техника кроля за 4 недели</h2>
         <div class="price">2 490 ₽</div>
         <p>После обращения в Telegram согласуем способ оплаты. Как только оплата поступит, я лично отправлю тебе PDF-файл.</p>
