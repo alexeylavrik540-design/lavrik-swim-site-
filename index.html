@@ -154,6 +154,16 @@ footer {background:#041321;color:#b8c9d5;padding:32px 0;font-size:13px}
  .mobile-nav-toggle { display:inline-flex; align-items:center; justify-content:center; }
  .mobile-links.open { display:block; }
 }
+
+.testimonials { background:var(--ice); }
+.review-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.review-card { background:#fff; border:1px solid #dce8ef; border-radius:20px; padding:25px; box-shadow:0 12px 30px #0737560a; }
+.review-stars { color:#e6a323; letter-spacing:3px; font-size:17px; margin-bottom:12px; }
+.review-card blockquote { color:#314b5d; font-size:14px; line-height:1.75; margin:0 0 16px; }
+.review-source { color:var(--muted); font-size:12px; font-weight:700; }
+.review-disclaimer { color:var(--muted); font-size:12px; text-align:center; margin-top:20px; }
+@media(max-width:850px) { .review-grid { grid-template-columns:1fr; } }
+
 </style>
 </head>
 <body>
@@ -323,6 +333,40 @@ footer {background:#041321;color:#b8c9d5;padding:32px 0;font-size:13px}
    <article class="step"><h3>Как купить PDF?</h3><p>Нажми кнопку покупки, напиши Алексею в личные сообщения Telegram, согласуй способ оплаты. После поступления оплаты файл будет отправлен вручную.</p></article>
    <article class="step"><h3>Можно ли заниматься с тренером?</h3><p>Да. Доступны видеоразбор плавания, индивидуальная онлайн-тренировка и онлайн-сопровождение. Детали согласуются лично.</p></article>
   </div>
+ </div>
+</section>
+
+
+<section class="testimonials" id="reviews">
+ <div class="container">
+  <div class="sectionhead">
+   <div class="kicker">Отзывы клиентов</div>
+   <h2>Что отмечают ученики</h2>
+   <p>Реальные отзывы о персональных занятиях по плаванию и работе с тренером.</p>
+  </div>
+  <div class="review-grid">
+   <article class="review-card">
+    <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+    <blockquote>«Алексей профессионал своего дела. К каждому у него свой подход и особая программа тренировок. Ему легко удалось привить мне любовь к плаванию. Вижу прогресс и буду дальше совершенствовать навыки».</blockquote>
+    <div class="review-source">Отзыв клиента · Яндекс Карты</div>
+   </article>
+   <article class="review-card">
+    <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+    <blockquote>«Алексей — отличный тренер, хорошо объясняет технику, даёт интересные задания, да и в целом тренировки проходят очень бодро!»</blockquote>
+    <div class="review-source">Отзыв клиента · Яндекс Карты</div>
+   </article>
+   <article class="review-card">
+    <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+    <blockquote>«Алексей смог найти подход к ребёнку, первые результаты тренировок уже видны».</blockquote>
+    <div class="review-source">Отзыв родителя · Яндекс Карты</div>
+   </article>
+   <article class="review-card">
+    <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+    <blockquote>«Хочется отметить вовлечённость Алексея в процесс: он всегда рядом с ребёнком, следит, отмечает успехи и ошибки, помогает разбирать и объясняет».</blockquote>
+    <div class="review-source">Отзыв родителя · Яндекс Карты</div>
+   </article>
+  </div>
+  <p class="review-disclaimer">Отзывы относятся к персональным занятиям с тренером и не являются отзывами покупателей PDF-программы.</p>
  </div>
 </section>
 
