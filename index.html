@@ -164,6 +164,12 @@ footer {background:#041321;color:#b8c9d5;padding:32px 0;font-size:13px}
 .review-disclaimer { color:var(--muted); font-size:12px; text-align:center; margin-top:20px; }
 @media(max-width:850px) { .review-grid { grid-template-columns:1fr; } }
 
+
+.review-actions { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin-top:26px; }
+.review-actions .btn { min-width:220px; }
+.review-actions .btn-outline { color:var(--blue); border-color:#b8d9e8; background:white; }
+@media(max-width:520px) { .review-actions { flex-direction:column; } .review-actions .btn { width:100%; } }
+
 </style>
 </head>
 <body>
@@ -338,81 +344,80 @@ footer {background:#041321;color:#b8c9d5;padding:32px 0;font-size:13px}
 
 
 <section class="testimonials" id="reviews">
- <div class="container">
-  <div class="sectionhead">
-   <div class="kicker">Отзывы клиентов</div>
    <h2>Что отмечают ученики</h2>
-   <p>Реальные отзывы о персональных занятиях по плаванию и работе с тренером.</p>
-  </div>
-  <div class="review-grid">
-   <article class="review-card">
-    <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
-    <blockquote>«Алексей профессионал своего дела. К каждому у него свой подход и особая программа тренировок. Ему легко удалось привить мне любовь к плаванию. Вижу прогресс и буду дальше совершенствовать навыки».</blockquote>
-    <div class="review-source">Отзыв клиента · Яндекс Карты</div>
-   </article>
-   <article class="review-card">
-    <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
-    <blockquote>«Алексей — отличный тренер, хорошо объясняет технику, даёт интересные задания, да и в целом тренировки проходят очень бодро!»</blockquote>
-    <div class="review-source">Отзыв клиента · Яндекс Карты</div>
-   </article>
-   <article class="review-card">
-    <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
-    <blockquote>«Алексей смог найти подход к ребёнку, первые результаты тренировок уже видны».</blockquote>
-    <div class="review-source">Отзыв родителя · Яндекс Карты</div>
-   </article>
-   <article class="review-card">
-    <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
-    <blockquote>«Хочется отметить вовлечённость Алексея в процесс: он всегда рядом с ребёнком, следит, отмечает успехи и ошибки, помогает разбирать и объясняет».</blockquote>
-    <div class="review-source">Отзыв родителя · Яндекс Карты</div>
-   </article>
-  </div>
-  <article class="review-card">
-   <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
-   <blockquote>«Неделя за неделей моя выносливость росла, дыхалка крепла и вот я уже плаваю как русалка, прыгаю с бортика, делаю проплыв 25 метров».</blockquote>
-   <div class="review-source">Отзыв взрослого ученика · Яндекс Карты</div>
-  </article>
-  <article class="review-card">
-   <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
-   <blockquote>«Посетил вводное занятие по плаванию у тренера Алексея Лаврика. Поскольку являюсь самоучкой, было очень интересно получить опыт у мастера в этом деле. Занятие прошло с огромной пользой, Алексей объясняет не что нужно делать, а почему. Стало интересно и дальше развивать навыки в плавании. Большое спасибо Алексею!»</blockquote>
-   <div class="review-source">Отзыв клиента · Яндекс Карты</div>
-  </article>
-  <article class="review-card">
-   <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
-   <blockquote>«Вы не просто говорите “делай так”, а раскладываете движение по фазам, объясняете физику и логику каждого гребка и толчка».</blockquote>
-   <div class="review-source">Отзыв ученика о разборе техники брасса · Яндекс Карты</div>
-  </article>
-  <article class="review-card">
-   <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
-   <blockquote>«Сын с удовольствием ходит на тренировки, не пропускает занятия. Спасибо Алексею!»</blockquote>
-   <div class="review-source">Отзыв родителя · Яндекс Карты</div>
-  </article>
-  <article class="review-card">
-   <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
-   <blockquote>«Тренер внимательный и отзывчивый. Рекомендую».</blockquote>
-   <div class="review-source">Отзыв клиента · Яндекс Карты</div>
-  </article>
-  <article class="review-card">
-   <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
-   <blockquote>«Очень грамотный и хороший тренер, который подошёл ко мне индивидуально. Особенно рекомендую его занятия в мини-группах».</blockquote>
-   <div class="review-source">Отзыв клиента · Яндекс Карты</div>
-  </article>
-  <article class="review-card">
-   <blockquote>«Онлайн-тренировки. Такие же интересные программы, как и очно. По ощущениям грамотно распределено время работы и отдыха в каждой тренировке, чего очень не хватало в самостоятельной работе. Отличное распределение стилей в каждой тренировке, то есть разнообразие нагрузок. В итоге виден прогресс и интересно».</blockquote>
-   <div class="review-source">Отзыв об онлайн-тренировках · сообщение клиента</div>
-  </article>
-  <article class="review-card">
-   <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
-   <blockquote>«Алексей в первую очередь внимательно выслушал меня о моём прошлом опыте в плавании. Очень комфортно давал инструктаж, наглядно показывая на суше, без давления и с пониманием к моему, пока не очень уверенному стилю. Благодарю за внимательный и бережный урок. Уверенна, с Алексеем у меня получится лучше освоить уверенное плавание».</blockquote>
-   <div class="review-source">Отзыв после первого индивидуального занятия · Яндекс Карты</div>
-  </article>
-  <article class="review-card">
-   <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
-   <blockquote>«Спасибо большое Алексею Лаврикову за тренировку. Настоящий профессионал!»</blockquote>
-   <div class="review-source">Георгий · Яндекс Карты</div>
-  </article>
-  <p class="review-disclaimer">Отзывы относятся к персональным занятиям с тренером и не являются отзывами покупателей PDF-программы.</p>
- </div>
-</section>
+   <p class="review-disclaimer">Отзывы относятся к персональным занятиям с тренером и не являются отзывами покупателей PDF-программы.</p>
+   <div class="review-grid">
+     <article class="review-card">
+         <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+         <blockquote>«Алексей профессионал своего дела. К каждому у него свой подход и особая программа тренировок. Ему легко удалось привить мне любовь к плаванию. Вижу прогресс и буду дальше совершенствовать навыки».</blockquote>
+         <div class="review-source">Отзыв клиента · Яндекс Карты</div>
+        </article>
+     <article class="review-card">
+         <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+         <blockquote>«Алексей — отличный тренер, хорошо объясняет технику, даёт интересные задания, да и в целом тренировки проходят очень бодро!»</blockquote>
+         <div class="review-source">Отзыв клиента · Яндекс Карты</div>
+        </article>
+     <article class="review-card">
+         <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+         <blockquote>«Алексей смог найти подход к ребёнку, первые результаты тренировок уже видны».</blockquote>
+         <div class="review-source">Отзыв родителя · Яндекс Карты</div>
+        </article>
+     <article class="review-card">
+         <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+         <blockquote>«Хочется отметить вовлечённость Алексея в процесс: он всегда рядом с ребёнком, следит, отмечает успехи и ошибки, помогает разбирать и объясняет».</blockquote>
+         <div class="review-source">Отзыв родителя · Яндекс Карты</div>
+        </article>
+     <article class="review-card">
+        <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+        <blockquote>«Неделя за неделей моя выносливость росла, дыхалка крепла и вот я уже плаваю как русалка, прыгаю с бортика, делаю проплыв 25 метров».</blockquote>
+        <div class="review-source">Отзыв взрослого ученика · Яндекс Карты</div>
+       </article>
+     <article class="review-card">
+        <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+        <blockquote>«Посетил вводное занятие по плаванию у тренера Алексея Лаврика. Поскольку являюсь самоучкой, было очень интересно получить опыт у мастера в этом деле. Занятие прошло с огромной пользой, Алексей объясняет не что нужно делать, а почему. Стало интересно и дальше развивать навыки в плавании. Большое спасибо Алексею!»</blockquote>
+        <div class="review-source">Отзыв клиента · Яндекс Карты</div>
+       </article>
+     <article class="review-card">
+        <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+        <blockquote>«Вы не просто говорите “делай так”, а раскладываете движение по фазам, объясняете физику и логику каждого гребка и толчка».</blockquote>
+        <div class="review-source">Отзыв ученика о разборе техники брасса · Яндекс Карты</div>
+       </article>
+     <article class="review-card">
+        <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+        <blockquote>«Сын с удовольствием ходит на тренировки, не пропускает занятия. Спасибо Алексею!»</blockquote>
+        <div class="review-source">Отзыв родителя · Яндекс Карты</div>
+       </article>
+     <article class="review-card">
+        <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+        <blockquote>«Тренер внимательный и отзывчивый. Рекомендую».</blockquote>
+        <div class="review-source">Отзыв клиента · Яндекс Карты</div>
+       </article>
+     <article class="review-card">
+        <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+        <blockquote>«Очень грамотный и хороший тренер, который подошёл ко мне индивидуально. Особенно рекомендую его занятия в мини-группах».</blockquote>
+        <div class="review-source">Отзыв клиента · Яндекс Карты</div>
+       </article>
+     <article class="review-card">
+        <blockquote>«Онлайн-тренировки. Такие же интересные программы, как и очно. По ощущениям грамотно распределено время работы и отдыха в каждой тренировке, чего очень не хватало в самостоятельной работе. Отличное распределение стилей в каждой тренировке, то есть разнообразие нагрузок. В итоге виден прогресс и интересно».</blockquote>
+        <div class="review-source">Отзыв об онлайн-тренировках · сообщение клиента</div>
+       </article>
+     <article class="review-card">
+        <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+        <blockquote>«Алексей в первую очередь внимательно выслушал меня о моём прошлом опыте в плавании. Очень комфортно давал инструктаж, наглядно показывая на суше, без давления и с пониманием к моему, пока не очень уверенному стилю. Благодарю за внимательный и бережный урок. Уверенна, с Алексеем у меня получится лучше освоить уверенное плавание».</blockquote>
+        <div class="review-source">Отзыв после первого индивидуального занятия · Яндекс Карты</div>
+       </article>
+     <article class="review-card">
+        <div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+        <blockquote>«Спасибо большое Алексею Лаврикову за тренировку. Настоящий профессионал!»</blockquote>
+        <div class="review-source">Георгий · Яндекс Карты</div>
+       </article>
+   </div>
+   <div class="review-actions">
+    <a class="btn" href="technique.html#buy">Купить PDF за 2 490 ₽</a>
+    <a class="btn btn-outline" href="#personal">Записаться на персональную работу</a>
+   </div>
+   <p class="review-disclaimer">Отзывы относятся к персональным занятиям с тренером и не являются отзывами покупателей PDF-программы.</p>
+ </section>
 
 <section id="gallery">
  <div class="container">
