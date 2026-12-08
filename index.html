@@ -1,4 +1,3 @@
-```
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -6,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Онлайн-плавание — LAVRIK SWIM</title>
 <meta name="description" content="Онлайн-программы плавания, видеоразбор техники, индивидуальные онлайн-тренировки и сопровождение от Алексея Лаврика, мастера спорта по плаванию.">
+<link rel="canonical" href="https://lavrik-swim.ru/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LAVRIK SWIM — плавание и техника кроля">
+<meta property="og:description" content="Программа по технике кроля за 4 недели и персональная работа с тренером.">
+<meta property="og:url" content="https://lavrik-swim.ru/">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -127,6 +131,14 @@ footer {background:#041321;color:#b8c9d5;padding:32px 0;font-size:13px}
  .stat strong {font-size:24px}
  .card {padding:23px}
 }
+
+.mobile-nav-toggle { display:none; border:1px solid #cfe7f2; background:#fff; color:var(--navy); border-radius:12px; padding:10px 13px; font:700 14px Manrope,Arial,sans-serif; cursor:pointer; }
+.mobile-links { display:none; padding:0 0 14px; }
+.mobile-links a { display:block; padding:10px 4px; font-weight:700; border-top:1px solid #e1ebf0; }
+@media(max-width:850px) {
+ .mobile-nav-toggle { display:inline-flex; align-items:center; justify-content:center; }
+ .mobile-links.open { display:block; }
+}
 </style>
 </head>
 <body>
@@ -143,8 +155,17 @@ footer {background:#041321;color:#b8c9d5;padding:32px 0;font-size:13px}
     <a href="#contact">Контакты</a>
     <a href="https://t.me/lavrikSwim" target="_blank" rel="noopener">Telegram-канал</a>
    </div>
+   <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="mobileLinks">Меню</button>
    <a class="btn" href="https://t.me/Aaallleeexxx96" target="_blank" rel="noopener">Написать мне</a>
   </nav>
+  <div class="mobile-links" id="mobileLinks">
+   <a href="#about">Обо мне</a>
+   <a href="#programs">Программы</a>
+   <a href="#personal">Персональная работа</a>
+   <a href="#how">Как это работает</a>
+   <a href="#contact">Контакты</a>
+   <a href="https://t.me/lavrikSwim" target="_blank" rel="noopener">Telegram-канал</a>
+  </div>
  </div>
 </header>
 
@@ -302,6 +323,20 @@ footer {background:#041321;color:#b8c9d5;padding:32px 0;font-size:13px}
  </div>
 </footer>
 
+<script>
+(() => {
+  const button = document.querySelector('.mobile-nav-toggle');
+  const menu = document.getElementById('mobileLinks');
+  if (!button || !menu) return;
+  button.addEventListener('click', () => {
+    const opened = menu.classList.toggle('open');
+    button.setAttribute('aria-expanded', String(opened));
+  });
+  menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    menu.classList.remove('open');
+    button.setAttribute('aria-expanded', 'false');
+  }));
+})();
+</script>
 </body>
 </html>
-```
