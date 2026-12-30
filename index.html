@@ -125,7 +125,7 @@ h2 {font-size:clamp(30px,4vw,44px);line-height:1.15;letter-spacing:-.8px}
 @media(max-width:850px) {.gallerygrid {grid-template-columns:1fr}}
 
 .cta p {color:#e0edf5;max-width:640px;margin:18px auto 25px}
-footer {background:#041321;color:#b8c9d5;padding:32px 0;font-size:13px}
+footer {background:#041321;color:#b8c9d5;padding:32px 0;font-size:13px}\n.site-footer nav {display:flex;gap:18px;flex-wrap:wrap}\n.site-footer a:hover {color:#fff;text-decoration:underline}\n@media(max-width:520px) {.site-footer nav {gap:10px 16px}}
 .footerrow {display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
 @media(max-width:1000px) {.cards {grid-template-columns:repeat(2,1fr)}}
 @media(max-width:850px) {
@@ -549,7 +549,16 @@ footer { line-height:1.7; }
 </section>
 </main>
 
-
+<footer class="site-footer">
+ <div class="container footerrow">
+  <span>© LAVRIK SWIM · Алексей Лаврик</span>
+  <nav aria-label="Ссылки в подвале">
+   <a href="technique.html">Программа по технике кроля</a>
+   <a href="requisites.html">Контакты</a>
+   <a href="https://t.me/lavrikSwim" target="_blank" rel="noopener">Telegram-канал</a>
+  </nav>
+ </div>
+</footer>
 
 <script>
 (() => {
