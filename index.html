@@ -275,10 +275,10 @@ footer { line-height:1.7; }
 </head>
 <body>
 
-<header>
+<header id="top">
  <div class="container">
   <nav>
-   <a class="logo" href="#">LAVRIK <span>SWIM</span></a>
+   <a class="logo" href="#top" aria-label="LAVRIK SWIM — наверх">LAVRIK <span>SWIM</span></a>
    <div class="links">
     <a href="#about">Обо мне</a>
     <a href="#programs">Программы</a>
@@ -569,10 +569,17 @@ footer { line-height:1.7; }
     const opened = menu.classList.toggle('open');
     button.setAttribute('aria-expanded', String(opened));
   });
-  menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  const closeMenu = () => {
     menu.classList.remove('open');
     button.setAttribute('aria-expanded', 'false');
-  }));
+  };
+  menu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.classList.contains('open')) {
+      closeMenu();
+      button.focus();
+    }
+  });
 })();
 </script>
 
