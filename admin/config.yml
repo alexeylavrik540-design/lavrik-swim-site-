@@ -1,6 +1,10 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: alexeylavrik540-design/lavrik-swim-site-
   branch: main
+  base_url: https://www.lavrik-swim.ru/api
+  auth_endpoint: auth
+  site_domain: www.lavrik-swim.ru
 
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
